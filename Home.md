@@ -2,7 +2,7 @@
 
 ### Problem
 
-Aim of this project is to help Dynamics CRM development cycle with unmanaged solutions and make it more maintainable for releases server to server along with maintaining versions. The process is built on top of out of the box **Patching** mechanism (introduced in CRM 2016). CRM 2016 does not support unmanaged patches to be imported into other than the source organization.
+CRM 2016 does not support unmanaged patches to be imported into other than the source organization. Aim of this project is to help Dynamics CRM development cycle with unmanaged solutions/patches and make it more maintainable for releases. Process is built on top of out of the box **Patching** mechanism (introduced in CRM 2016). 
 
 ### Solution
 
