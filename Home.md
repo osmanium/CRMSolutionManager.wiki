@@ -7,7 +7,7 @@ Aim of this project is to help Dynamics CRM development cycle with unmanaged sol
 ### Solution
 
 CRMSolutionManager brings 2 new features, **Patches To Solution** and **Apply Solution Upgrade**;
-* Patches To Solution, works on selected 1 solution in **Solutions** screen (**e.g. Solution A**). Below are the steps it follows;
+* Patches To Solution, works on selected 1 solution in **Solutions** screen (**e.g. Solution A**). Below are the steps;
  * Checks patches belongs to selected solution (**Solution A**), 
  * Creates a new solution with the main solution name and timestamp concatnated (**Solution B yyyy_MM_dd_hh_mm_ss**),
  * Moves all the components into newly created solution
@@ -15,7 +15,7 @@ CRMSolutionManager brings 2 new features, **Patches To Solution** and **Apply So
  * In conclusion, Solution B is unmanaged and contains only the components which are worked on recently.
  * Decreases solution import time 
 
-* Apply Solution Upgrade, works on selected 1 solution in **Solutions** screen (**e.g. Solution A**). Below are the steps it follows;
+* Apply Solution Upgrade, works on selected 1 solution in **Solutions** screen (**e.g. Solution A**). Below are the steps;
  * Let's assume Solution B, which contains recent development, is deployed on clients servers,
  * This means there can be multiple deployments and in time this list can grow,
  * To prevent list grow in each deployment, solutions can be merged with the main solution,
@@ -23,5 +23,10 @@ CRMSolutionManager brings 2 new features, **Patches To Solution** and **Apply So
  * Upgrades main solution's version,
  * Revemos the upgrade solution
 
+
+### Installation
+
+
+### Releases
 
 
