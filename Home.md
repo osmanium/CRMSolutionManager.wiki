@@ -29,4 +29,5 @@ CRMSolutionManager brings 2 new features, **Patches To Solution** and **Apply So
 
 ### Releases
 
-
+* v0.1.0.0 - Beta
+ * 
